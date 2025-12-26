@@ -1,0 +1,13 @@
+streamlit>=1.25.0
+openai>=1.0.0
+faiss-cpu>=1.7.4
+tqdm
+numpy
+PyPDF2
+beautifulsoup4
+requests
+python-dotenv
+reportlab
+python-docx
+pillow
+pip install streamlit faiss-cpu sentence-transformers PyPDF2 beautifulsoup4 requests numpy
